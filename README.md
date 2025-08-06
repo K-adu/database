@@ -15,7 +15,7 @@ A comprehensive in-memory database built from scratch in Go for educational purp
 ```bash
 # Clone the repository
 git clone <repository-url>
-cd demo_database
+cd database
 
 # Download dependencies
 go mod tidy
