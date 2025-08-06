@@ -2,15 +2,6 @@
 
 A comprehensive in-memory database built from scratch in Go for educational purposes. Perfect for demonstrating advanced database concepts including transactions, Write-Ahead Logging (WAL), indexing, and more.
 
-## 🌟 Features
-
-- **In-Memory Storage** - Fast data operations with complete in-memory storage
-- **Transaction Management** - ACID transactions with BEGIN, COMMIT support
-- **Write-Ahead Logging (WAL)** - Durability and crash recovery mechanisms
-- **Indexing** - B-tree and hash indexes for optimized queries
-- **Real-time Web UI** - Beautiful dashboard for visualizing database operations
-- **CLI Interface** - Comprehensive command-line tools for database management
-- **Comprehensive Logging** - Detailed operation logs for learning and debugging
 
 ## 🚀 Quick Start
 
